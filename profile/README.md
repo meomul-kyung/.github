@@ -12,7 +12,7 @@
 
 ### [🌏 머물;경 둘러보기 →](https://meomulgyeong-frontend-one.vercel.app)
 
-<sub>2026 관광데이터 활용 공모전 웹·앱 개발 부문 출품작 · Team 모을경</sub>
+<sub>2026 관광데이터 활용 공모전 웹·앱 개발 부문 출품작</sub>
 
 </div>
 
