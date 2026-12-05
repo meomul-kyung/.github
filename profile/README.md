@@ -1,319 +1,188 @@
 <div align="center">
-  <h1>머물;경(慶) - 경북 인구감소지역 체류형 여행 추천 서비스</h1>
-  <p>🏞️ "어디 가서 무엇을 볼 것인가"가 아니라, "왜 이 지역에 머물러야 하는가" 🏞️</p>
+
+<a href="https://meomulgyeong-frontend-one.vercel.app">
+  <img src="https://raw.githubusercontent.com/meomul-kyung/.github/main/profile/assets/logo.svg" width="96" alt="머물;경 로고"/>
+</a>
+
+# 머물;경(慶)
+
+**여행이 머무는 곳, 경북의 새로운 발견**
+
+경상북도 인구감소지역 15곳을 위한 체류형 여행 추천 서비스
+
+### [🌏 머물;경 둘러보기 →](https://meomulgyeong-frontend-one.vercel.app)
+
+<sub>2026 관광데이터 활용 공모전 웹·앱 개발 부문 출품작 · Team 모을경</sub>
+
 </div>
 
 <br/>
 
-<!-- [사진 ①] 메인 이미지 — 서비스 대표 화면 또는 로고
-<div align="center">
-  <img src="./assets/Main.png" alt="Main" style="border-radius: 10px;"/>
-</div>
--->
+<table>
+  <tr>
+    <td align="center"><img src="https://raw.githubusercontent.com/meomul-kyung/.github/main/profile/assets/screen-home.jpg" width="150" alt="홈"/></td>
+    <td align="center"><img src="https://raw.githubusercontent.com/meomul-kyung/.github/main/profile/assets/screen-recommend.jpg" width="150" alt="지역 추천"/></td>
+    <td align="center"><img src="https://raw.githubusercontent.com/meomul-kyung/.github/main/profile/assets/screen-itinerary.jpg" width="150" alt="여행 일정"/></td>
+    <td align="center"><img src="https://raw.githubusercontent.com/meomul-kyung/.github/main/profile/assets/screen-region.jpg" width="150" alt="지역 상세"/></td>
+    <td align="center"><img src="https://raw.githubusercontent.com/meomul-kyung/.github/main/profile/assets/screen-mypage.jpg" width="150" alt="마이페이지"/></td>
+  </tr>
+  <tr>
+    <td align="center"><sub>홈</sub></td>
+    <td align="center"><sub>지역 추천</sub></td>
+    <td align="center"><sub>여행 일정</sub></td>
+    <td align="center"><sub>지역 상세</sub></td>
+    <td align="center"><sub>마이페이지</sub></td>
+  </tr>
+</table>
 
 <br/>
-
-<!-- [링크] 배포 후 주석 해제
-<div align="center">
-  <a href="">서비스 바로가기</a>
-  &nbsp; | &nbsp;
-  <a href="">Swagger</a>
-  &nbsp; | &nbsp;
-  <a href="">Notion</a>
-</div>
--->
-
----
 
 ## ✍️ 프로젝트 개요
 
-- **프로젝트명:** 머물;경(慶)
-- **프로젝트 형태:** 2026 관광데이터 활용 공모전 (웹·앱 개발 부문) 출품작
-- **목표:** 스쳐 가는 관광이 아닌 체류형 여행을 설계하고, 그 여행이 지역에 남긴 기여를 공공 기준으로 환산해 제공하는 서비스 개발
-- **대상 지역:** 행정안전부 지정 경상북도 인구감소지역 15개 시·군
-- **주요 타겟 사용자:** 지역 여행을 계획하는 20~40대 개인 여행자
+| 항목 | 내용 |
+|---|---|
+| **공모전** | 2026 관광데이터 활용 공모전 (웹·앱 개발 부문) |
+| **개발 기간** | 2026.07 ~ 2026.09 |
+| **대상 지역** | 행정안전부 지정 경북 인구감소지역 15곳 — 고령·문경·봉화·상주·성주·안동·영덕·영양·영주·영천·울릉·울진·의성·청도·청송 |
+| **한 줄 소개** | 취향에 맞는 지역을 추천하고, 머무는 일정을 만들어 주고, 여행이 지역에 남긴 기여를 공공 기준으로 보여주는 서비스 |
 
----
+<br/>
 
-## ✍️ 프로젝트 소개
+## 💡 기획 배경
 
-### 프로젝트 배경
+전국 89개 인구감소지역 중 15곳이 경상북도에 있습니다. 안동 하회마을, 문경새재, 울진 바다처럼 관광 자원은 충분하지만, 여행은 일부 유명 도시와 당일치기에 몰려 체류와 소비로 이어지지 못하고 있습니다.
 
-인구감소지역의 관광은 다음과 같은 문제를 안고 있습니다:
+「인구감소지역 지원 특별법」은 주민등록지가 아닌 지역에서 **하루 3시간 이상 머무는 사람**을 생활인구로 셉니다. 지역에 필요한 것은 더 많은 방문객이 아니라 **더 오래 머무는 방문객**이라는 점에서 출발했습니다.
 
-1. **방문은 있으나 체류가 없음:**
-   - 대부분의 여행이 당일치기로 한두 곳만 둘러보고 끝남.
-   - 방문객 수는 집계되지만, 지역에 실질적으로 남는 것은 적음.
+| 문제 | 머물;경의 접근 |
+|---|---|
+| 당일치기로 한두 곳만 보고 떠남 | 하루 단위로 관광·식사·휴식을 배치한 **체류형 일정** 자동 생성 |
+| 기존 플랫폼은 인기 지역 위주로 추천 | 추천 범위를 **경북 인구감소지역 15곳**으로 한정 |
+| 운영시간·휴무일 정보가 부정확해 헛걸음 | 방문 요일과 대조한 **휴무 가능성 경고**, 조회 실패 시 임의 값 대신 빈칸으로 안내 |
+| 여행이 지역에 어떤 도움이 됐는지 알 수 없음 | 여행 후 **생활인구 산입일수·지역 소비액** 산출 |
 
-2. **기존 여행 서비스의 한계:**
-   - 인기·검색량 순으로 유명 관광지를 나열하는 구조.
-   - "얼마나 머물지"는 사용자가 알아서 정해야 하며, 체류를 전제로 설계된 일정이 없음.
-
-3. **여행 정보의 신뢰성 문제:**
-   - 운영시간·휴무일 정보의 출처와 최신성이 불분명.
-   - 조회에 실패해도 오래된 값이 그대로 노출되어 현장에서 헛걸음이 발생.
-
-**머물;경**은 위 문제를 해결하기 위해 「인구감소지역 지원 특별법」의 **생활인구** 개념을 서비스 한가운데에 놓았습니다.
-해당 법에서 체류인구는 *"주민등록지가 아닌 지역을 월 1회 이상 방문해 하루 3시간 이상 머무는 사람"* 으로 정의됩니다.
-즉 지역에 필요한 것은 더 많은 방문객이 아니라 **더 오래 머무는 방문객**입니다.
-
----
-
-### 문제점 해결
-
-- **체류를 전제로 한 일정 설계:** 1박 단위로 관광지·체험 3곳과 음식점 2곳을 배치하고, 여행 기간 중 열리는 지역 축제를 자동 편입하여 "머무는 이유"가 있는 일정을 생성.
-- **추천 대상의 한정:** 유명 관광지가 아닌 행정안전부 지정 인구감소지역 15곳만을 대상으로 추천하여, 분산이 필요한 지역으로 여행 수요를 유도.
-- **정확성의 구조화:** 모든 외부 조회 결과에 출처와 조회 시각을 함께 제공하고, 실패 시 임의로 채우지 않고 빈칸임을 명시하며, 휴무일은 단정하지 않고 가능성으로 안내.
-- **기여의 가시화:** 여행 완료 시 생활인구 산입일수와 예상 소비액을 공개된 공공 기준으로 산출하여, 여행의 끝이 후기가 아닌 지역 기여 기록이 되도록 설계.
-
----
-
-## 🚀 프로젝트 목표
-
-1. **체류형 여행으로의 전환:**
-   - 당일치기 중심의 지역 관광을 1박 이상의 체류형 일정으로 유도.
-   - 이동·식사·휴식이 포함된 현실적인 하루 구성 제공.
-
-2. **여행 정보의 신뢰 확보:**
-   - 출처·조회 시각 표기와 빈칸 명시로 잘못된 정보로 인한 현장 손해 방지.
-   - 휴무 가능성 사전 경고로 헛걸음 감소.
-
-3. **지역 기여의 정량화:**
-   - 개인의 여행이 만든 생활인구 산입일수와 소비액을 공공 기준으로 환산.
-   - 서비스 전체 누적 기여 현황을 공개하여 지방소멸 대응 효과를 가시화.
-
----
+<br/>
 
 ## 📌 주요 기능
 
-### **0. 소셜 로그인 | 온보딩**
+### 1. 조건 기반 지역 추천
+- 여행 취향(9종 중 최대 3개) · 동행 형태(혼자·연인·친구·가족) · 여행 기간을 고르면 **상위 3개 지역**을 추천 사유와 함께 제공
+- 지역별 태그 점수에, 한국관광공사 **관광 수요 강도** 데이터로 계산한 체류 기간 적합도를 더해 순위 산출 → 숙박일수에 따라 추천 지역이 달라짐
+- 추천 없이 태그 필터로 15개 지역을 직접 둘러보기도 가능
 
-- 카카오 | 구글 | 네이버 소셜 로그인
-- 최초 로그인 시 닉네임 설정 후 서비스 진입
+### 2. 체류형 여행 일정 자동 생성
+- TourAPI로 장소를 조회해 **하루 관광 3곳 + 식당 2곳**의 Day별 일정을 자동 생성
+- 여행 기간에 열리는 **축제·행사를 해당 일자에 자동 삽입**
+- 장소 개별 교체, 전체 재생성(이전 추천 장소 제외), 통신이 불안정한 현장을 위한 **PDF 저장·인쇄**
 
-<!--
-<div align="center">
-<img src="./assets/로그인.gif" alt="로그인" style="border-radius: 10px; width: 700px;"/>
-</div>
--->
+### 3. 이동 정보 · 운영시간 · 날씨
+- 구간별 **자차·대중교통 소요시간과 요금 비교**, 요금 0원 구간은 무료버스 배지 표시
+- 15개 시·군 공식 버스 시간표 연결, 카카오맵·네이버지도 길찾기 링크
+- 방문 요일이 휴무일과 겹치면 **경고 배지**와 함께 바로 다른 장소로 교체
+- 기상청 단기·중기예보를 이어 여행일 기준 최대 10일 날씨 제공
 
----
+### 4. 지역 스토리
+- 지역 정체성 문구와 **현지인 꿀정보**로 "왜 이 지역에 머물러야 하는가"를 먼저 설명
 
-### **1. 조건 기반 지역 추천**
+### 5. 여행 결과 기반 지역 기여도
+- 여행 완료 후 체류 일자·인원·사용 금액을 입력하면 **방문 지역 수 · 누적 체류시간 · 지역 소비 · 생활인구 산입일수**를 산출
+  - 생활인구 산입: 특별법 기준 그대로, 3시간 이상 머문 날만 1일로 계산
+  - 예상 소비액: 2025 국민여행조사 기준 1인 1일 66,000원 적용
+- 마이페이지에서 15개 지역 **스탬프**, 저장한 일정, 완료한 여행 기록 관리
 
-- **기능 설명:** 사용자가 선택한 취향·동행 유형·희망 숙박일수를 가중 합산하여, 경북 15개 인구감소지역 중 적합한 3곳을 추천합니다.
+<br/>
 
-- **선택 조건:**
-  - 취향 9종: 한옥·유교 / 자연 / 바다 / 걷기 / 힐링 / 음식 / 자전거 / 역사 / 밤하늘
-  - 동행 유형 4종: 혼자 / 커플 / 친구 / 가족
-  - 희망 숙박일수
+## ✨ 차별점
 
-- **제공 정보:** 매칭된 취향 태그, 추천 이유, 지역 대표 장소
+- **출처가 분명한 정보** — 실시간 API 응답에 출처와 조회 시각을 표기하고, 실패하면 추정 값으로 채우지 않음
+- **실측 데이터 기반 추천** — 지역별 권장 체류일수를 고정값이 아닌 관광 수요 강도 지표로 산출
+- **공공 기준에 근거한 기여도** — 서비스 자체 점수가 아니라 특별법과 국민여행조사 통계를 그대로 적용
 
-<!--
-<div align="center">
-<img src="./assets/지역추천.gif" alt="지역추천" style="border-radius: 10px; width: 700px;"/>
-</div>
--->
+<br/>
 
----
+## 🏗️ 시스템 구성
 
-### **2. 체류형 여행 일정 자동 생성**
+```mermaid
+flowchart LR
+    U[사용자<br/>모바일 웹] --> F[Frontend<br/>React · Vercel]
+    F -->|REST API| B[Backend<br/>Spring Boot · Docker]
+    B --> DB[(MySQL)]
+    B --> T[한국관광공사<br/>TourAPI · 관광 수요 강도]
+    B --> W[기상청<br/>단기·중기예보]
+    B --> K[카카오<br/>모빌리티·지도]
+    B --> O[카카오·구글·네이버<br/>OAuth 2.0]
+```
 
-- **기능 설명:** 선택한 지역과 기간에 맞춰 1박 단위의 여행 일정을 자동으로 생성합니다.
-
-- **주요 과정:**
-  1. TourAPI에서 해당 지역의 관광지·체험·음식점 목록을 실시간 조회.
-  2. 1박당 관광지·체험 3곳 + 음식점 2곳을 순서대로 배치하고 도착·출발 일정을 포함.
-  3. 여행 기간 중 열리는 지역 축제·행사를 자동으로 일정에 편입.
-
-- **추가 기능:** 마음에 들지 않는 항목의 개별 교체, 일정 전체 재생성
-
-<!--
-<div align="center">
-<img src="./assets/일정생성.gif" alt="일정생성" style="border-radius: 10px; width: 700px;"/>
-</div>
--->
-
----
-
-### **3. 현장 정보 제공**
-
-- **기능 설명:** 일정에 포함된 장소와 이동 구간에 대해, 실제 방문에 필요한 정보를 실시간으로 제공합니다.
-
-| 정보 | 내용 |
-|---|---|
-| **운영시간·휴무일** | 방문 요일과 대조해 휴무 가능성을 경고. 단정하지 않고 원문과 함께 안내 |
-| **날씨** | 여행일까지 3일 이내는 단기예보, 4~10일은 중기예보로 자동 전환 |
-| **이동 경로** | 자차는 소요시간·거리·예상 택시요금, 대중교통은 소요시간·요금·환승·경로선을 구간별로 제공 |
-| **지역 버스** | 15개 시·군의 공식 버스 시간표 링크와 관내 무료버스 안내 제공 |
-
-<!--
-<div align="center">
-<img src="./assets/휴무경고.png" alt="휴무경고" style="border-radius: 10px; width: 700px;"/>
-</div>
-
-<div align="center">
-<img src="./assets/이동경로.png" alt="이동경로" style="border-radius: 10px; width: 700px;"/>
-</div>
--->
-
----
-
-### **4. 지역 스토리 및 관광 정보 제공**
-
-- **기능 설명:** 각 지역의 정체성을 담은 소개와 함께, 한국관광공사 데이터 기반 지역 대표 사진을 제공합니다.
-- 단순한 관광지 나열이 아니라 "이 지역이 어떤 곳인가"를 먼저 설명하여, 머물러야 할 이유를 전달합니다.
-
-<!--
-<div align="center">
-<img src="./assets/지역상세.png" alt="지역상세" style="border-radius: 10px; width: 700px;"/>
-</div>
--->
-
----
-
-### **5. 여행 결과 기반 지역 기여도 산출**
-
-- **기능 설명:** 여행을 완료하면 체류시간과 인원을 바탕으로 지역 기여도를 산출합니다.
-
-- **산출 항목:**
-  - 생활인구 산입일수 — 「인구감소지역 지원 특별법」 체류인구 기준(하루 3시간 이상) 적용
-  - 예상 소비액 — 2025 국민여행조사 기준 1인 1일 단가 적용
-  - 방문 지역 스탬프 수집
-
-- **서비스 전체 누적 기여 현황:** 총 여행 수·여행자 수·누적 체류일수·예상 소비액·지역별 랭킹을 로그인 없이 공개
-
-<!--
-<div align="center">
-<img src="./assets/기여도.png" alt="기여도" style="border-radius: 10px; width: 700px;"/>
-</div>
-
-<div align="center">
-<img src="./assets/누적현황.png" alt="누적현황" style="border-radius: 10px; width: 700px;"/>
-</div>
--->
-
----
+<br/>
 
 ## 📊 활용 데이터
 
-### 한국관광공사 OpenAPI
-
-| API | 활용 |
-|---|---|
-| **국문 관광정보 서비스 (TourAPI)** | 지역별 장소 목록, 지역 축제·행사, 콘텐츠 타입, 이용시간·휴무일 조회 — 지역 추천·일정 생성·휴무 경고·대표 사진의 핵심 데이터 |
-
-> TourAPI 응답은 로컬 DB에 저장하지 않고 **요청 시점에 실시간 호출**합니다.
-> 출처: ⓒ한국관광공사
-
-### 그 외 데이터
-
 | 데이터 | 활용 |
 |---|---|
-| 기상청 단기예보 조회서비스 | 여행일 3일 이내 시간별 날씨 |
-| 기상청 중기예보 조회서비스 | 여행일 4~10일 하늘상태·최저/최고기온 |
-| 카카오모빌리티 길찾기 | 자차 이동 구간별 경로·소요시간·택시요금 |
-| 카카오맵 대중교통 경로 | 대중교통 구간별 소요시간·요금·환승·경로선 |
-| 행정안전부 인구감소지역 지정 데이터 | 추천 대상을 경북 15개 인구감소지역으로 한정하는 기준 |
-| 지자체 공식 버스 시간표 (15개 시·군) | 대중교통 이용 시 공식 시간표 링크 제공 |
+| **한국관광공사 국문 관광정보 서비스** | 지역별 장소·축제 조회, 운영시간·휴무일, 대표 사진 — 일정 생성의 핵심 데이터 |
+| **한국관광공사 지역별 관광 수요 강도** | 숙박일수별 체류 강도로 지역 추천 점수 보정 |
+| 기상청 단기예보 · 중기예보 | 여행 기간 날씨 |
+| 카카오모빌리티 길찾기 · 카카오맵 대중교통 | 구간별 경로, 소요시간, 요금, 환승 |
+| 행정안전부 인구감소지역 지정 현황 | 추천 대상 지역 기준 |
+| 지자체 공식 버스 시간표 | 15개 시·군 대중교통 안내 |
+| 카카오 · 네이버 · 구글 OAuth 2.0 | 소셜 로그인 |
 
----
-
-## 📐 기여도 산출 기준
-
-서비스가 임의로 만든 점수가 아니라, 공개된 공공 기준을 그대로 적용합니다.
-
-| 항목 | 기준 |
-|---|---|
-| **생활인구 산입일수** | 「인구감소지역 지원 특별법」의 체류인구 기준 — 하루 3시간 이상 체류한 날만 1일로 산입 |
-| **1인 1일 소비 단가** | 2025 국민여행조사 국내여행 1인 1회 평균 132,000원 ÷ 숙박여행 평균 1박 2일 = **66,000원** |
-| **정책 버전** | 산출 결과에는 항상 적용된 정책 버전을 함께 기록 |
-
----
-
-## 🧑‍💻 팀원 소개
-
-| **이름** | **역할** | **GitHub** |
-|:--------:|:--------:|:----------:|
-| 안재일 | Backend | |
-| 박혜일 | Backend | |
-| 김재웅 | Frontend | |
-| 김온유 | Frontend | |
-
----
+<br/>
 
 ## ⚙️ 기술 스택
 
-<table>
-  <thead>
-    <tr>
-      <th>분류</th>
-      <th>기술 스택</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>프론트엔드</td>
-      <td>
-        <img src="https://img.shields.io/badge/React_19-61DAFB?style=flat&logo=react&logoColor=black"/>
-        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white"/>
-        <img src="https://img.shields.io/badge/React_Router-CA4245?style=flat&logo=reactrouter&logoColor=white"/>
-        <img src="https://img.shields.io/badge/TailwindCSS-06B6D4?style=flat&logo=tailwindcss&logoColor=white"/>
-        <img src="https://img.shields.io/badge/Vite-646CFF?style=flat&logo=vite&logoColor=white"/>
-      </td>
-    </tr>
-    <tr>
-      <td>백엔드</td>
-      <td>
-        <img src="https://img.shields.io/badge/Java_21-007396?style=flat&logo=openjdk&logoColor=white"/>
-        <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat&logo=spring-boot&logoColor=white"/>
-        <img src="https://img.shields.io/badge/JWT-000000?style=flat&logo=jsonwebtokens&logoColor=white"/>
-        <img src="https://img.shields.io/badge/Lombok-BC4521?style=flat&logo=lombok&logoColor=white"/>
-        <img src="https://img.shields.io/badge/Gradle-02303A?style=flat&logo=gradle&logoColor=white"/>
-      </td>
-    </tr>
-    <tr>
-      <td>데이터베이스</td>
-      <td>
-        <img src="https://img.shields.io/badge/MySQL_8.0-4479A1?style=flat&logo=mysql&logoColor=white"/>
-      </td>
-    </tr>
-    <tr>
-      <td>인프라</td>
-      <td>
-        <img src="https://img.shields.io/badge/AWS_EC2-FF9900?style=flat&logo=amazon-ec2&logoColor=white"/>
-        <img src="https://img.shields.io/badge/Ubuntu_24.04-E95420?style=flat&logo=ubuntu&logoColor=white"/>
-        <img src="https://img.shields.io/badge/Nginx_1.24-009639?style=flat&logo=nginx&logoColor=white"/>
-        <img src="https://img.shields.io/badge/Let's_Encrypt-003A70?style=flat&logo=letsencrypt&logoColor=white"/>
-        <img src="https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white"/>
-        <img src="https://img.shields.io/badge/Vercel-000000?style=flat&logo=vercel&logoColor=white"/>
-      </td>
-    </tr>
-    <tr>
-      <td>협업 도구</td>
-      <td>
-        <img src="https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white"/>
-        <img src="https://img.shields.io/badge/Notion-000000?style=flat&logo=notion&logoColor=white"/>
-      </td>
-    </tr>
-  </tbody>
+| 분류 | 기술 |
+|---|---|
+| **Frontend** | <img src="https://img.shields.io/badge/React_19-61DAFB?style=flat&logo=react&logoColor=black"/> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white"/> <img src="https://img.shields.io/badge/Vite-646CFF?style=flat&logo=vite&logoColor=white"/> <img src="https://img.shields.io/badge/React_Router-CA4245?style=flat&logo=reactrouter&logoColor=white"/> <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat&logo=tailwindcss&logoColor=white"/> |
+| **Backend** | <img src="https://img.shields.io/badge/Java_21-007396?style=flat&logo=openjdk&logoColor=white"/> <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat&logo=springboot&logoColor=white"/> <img src="https://img.shields.io/badge/Spring_Security-6DB33F?style=flat&logo=springsecurity&logoColor=white"/> <img src="https://img.shields.io/badge/Spring_Data_JPA-6DB33F?style=flat&logo=spring&logoColor=white"/> <img src="https://img.shields.io/badge/JWT-000000?style=flat&logo=jsonwebtokens&logoColor=white"/> <img src="https://img.shields.io/badge/Gradle-02303A?style=flat&logo=gradle&logoColor=white"/> |
+| **Database** | <img src="https://img.shields.io/badge/MySQL_8-4479A1?style=flat&logo=mysql&logoColor=white"/> |
+| **Infra** | <img src="https://img.shields.io/badge/AWS_EC2-FF9900?style=flat&logo=amazonec2&logoColor=white"/> <img src="https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white"/> <img src="https://img.shields.io/badge/Nginx-009639?style=flat&logo=nginx&logoColor=white"/> <img src="https://img.shields.io/badge/Let's_Encrypt-003A70?style=flat&logo=letsencrypt&logoColor=white"/> <img src="https://img.shields.io/badge/Vercel-000000?style=flat&logo=vercel&logoColor=white"/> |
+| **Collaboration** | <img src="https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white"/> <img src="https://img.shields.io/badge/Notion-000000?style=flat&logo=notion&logoColor=white"/> |
+
+<br/>
+
+## 🧑‍💻 팀원
+
+<table align="center">
+  <tr>
+    <td align="center" width="220">
+      <a href="https://github.com/jaeiling"><img src="https://github.com/jaeiling.png?size=120" width="100" alt="jaeiling"/></a><br/>
+      <b>안재일</b><br/>
+      <sub>Backend · <a href="https://github.com/jaeiling">@jaeiling</a></sub>
+    </td>
+    <td align="center" width="220">
+      <a href="https://github.com/Tsunami1030"><img src="https://github.com/Tsunami1030.png?size=120" width="100" alt="Tsunami1030"/></a><br/>
+      <b>박혜일</b><br/>
+      <sub>Backend · <a href="https://github.com/Tsunami1030">@Tsunami1030</a></sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="220">
+      <a href="https://github.com/grbuguj"><img src="https://github.com/grbuguj.png?size=120" width="100" alt="grbuguj"/></a><br/>
+      <b>김재웅</b><br/>
+      <sub>Frontend · <a href="https://github.com/grbuguj">@grbuguj</a></sub>
+    </td>
+    <td align="center" width="220">
+      <a href="https://github.com/kim-onyu"><img src="https://github.com/kim-onyu.png?size=120" width="100" alt="kim-onyu"/></a><br/>
+      <b>김온유</b><br/>
+      <sub>Frontend · <a href="https://github.com/kim-onyu">@kim-onyu</a></sub>
+    </td>
+  </tr>
 </table>
 
----
+<br/>
 
 ## 📂 저장소
 
-| 저장소 | 내용 |
+| 저장소 | 설명 |
 |---|---|
-| **meomul-kyung** | 백엔드 — 지역 추천, 일정 생성, 외부 API 연동, 기여도 산출 |
-| **meomulgyeong-frontend** | 프론트엔드 — 모바일 웹 화면 |
+| [**back**](https://github.com/meomul-kyung/back) | Spring Boot 백엔드 — 지역 추천, 일정 생성, 외부 API 연동, 기여도 산출 |
+| [**front**](https://github.com/meomul-kyung/front) | React 프론트엔드 — 모바일 웹 화면 |
+
+<br/>
 
 ---
 
 <div align="center">
-<sub>
-2026 관광데이터 활용 공모전(웹·앱 개발 부문) 출품작<br/>
-관광 정보 출처: ⓒ한국관광공사 · 날씨 정보 출처: 기상청
-</sub>
+<sub>관광 정보 출처: ⓒ한국관광공사 · 날씨 정보 출처: 기상청</sub>
 </div>
